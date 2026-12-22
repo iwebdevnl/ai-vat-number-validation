@@ -1,6 +1,5 @@
 ---
 description: Obtain a consultation number as evidence that a VAT number was verified.
-allowed-tools: mcp__plugin_ai-vat-number-validation_vat__company_verify_vat
 ---
 
 Obtain evidence of verification for: $ARGUMENTS

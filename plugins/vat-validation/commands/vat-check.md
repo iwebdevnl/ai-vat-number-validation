@@ -1,6 +1,5 @@
 ---
 description: Verify an EU VAT number and cross-check the company name and address.
-allowed-tools: mcp__plugin_ai-vat-number-validation_vat__company_verify_vat
 ---
 
 Verify this VAT number: $ARGUMENTS
